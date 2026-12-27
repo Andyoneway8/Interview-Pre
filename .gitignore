@@ -1,0 +1,25 @@
+# Only public resources are tracked by default.
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/LICENSE
+!/.agents/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/*/
+/.agents/skills/*/*
+!/.agents/skills/*/SKILL.md
+!/guides/
+/guides/*
+!/guides/*.md
+!/templates/
+/templates/*
+!/templates/*.md
+
+# Never rely on ignore rules to protect a file already tracked by Git.
+**/PROGRESS.md
+**/*.private.md
+**/*.local.md
+**/.env*
