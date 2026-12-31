@@ -6,6 +6,7 @@ This repository contains reusable interview coaching instructions, general guida
 
 - Respond in the language requested. Ask interview questions in the requested interview language. Use the conversation language when no preference is given.
 - For an interactive interview, follow `.agents/skills/mock-interview/SKILL.md`. For feedback on an existing answer, use `.agents/skills/answer-review/SKILL.md`.
+- Use `rubrics/general.md` for requested scores. Use `templates/personal-profile.md` and `templates/session-summary.md` as optional prompts in chat. Leave repository templates blank.
 - Keep coaching, personal answers, scores, and progress in the conversation. Do not write them to this repository, including ignored files or branches.
 - Distinguish the speaker's own decisions from team outcomes. Preserve uncertainty. Do not invent evidence, credentials, metrics, or institutional requirements.
 

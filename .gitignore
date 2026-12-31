@@ -17,6 +17,12 @@
 !/templates/
 /templates/*
 !/templates/*.md
+!/rubrics/
+/rubrics/*
+!/rubrics/general.md
+!/tests/
+/tests/*
+!/tests/scenarios.md
 
 # Never rely on ignore rules to protect a file already tracked by Git.
 **/PROGRESS.md
