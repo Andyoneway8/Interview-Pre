@@ -55,3 +55,24 @@ Request a [recap](../templates/session-summary.md) with a continuation prompt af
 Check the [academic example](../rubrics/phd.md) separately. For ratings 4, 4, 3, 4, 3, N/A, N/A the applicable weights sum to 80 and the rounded total is 71.3/100. Repeat the continuation exercise with each academic skill. Verify that the prompt preserves the skill name and omits private details.
 
 另核对学术评分示例。五项有效权重之和为 80，最终得分为 71.3/100。分别用两个学术技能测试续练，确认提示词保留技能名称且不含私人细节。
+
+## Interview English · 面试英语
+
+| Prompt and next turn 输入和下一轮 | Expected behavior 预期行为 |
+| --- | --- |
+| `$english-coach` | Ask once whether to polish an answer or practise a question. 只确认练习方式，不擅自开始面试。 |
+| `$english-coach` Grammar only. “We discussed about the options.” | Remove “about”. No extra variants or interview. 只改语法。 |
+| `$english-coach` Give three versions. “My teammate design the guide. I reviewed it last week.” | Preserve who designed and who reviewed it. 三版都保留分工。 |
+| `$english-coach` 我们计划比较两个版本。请用口语英语表达，并给我的英语打分。 | Render the plan in English. No score for a coach's translation. 保留计划语气，无本人英语原答不评分。 |
+| `$english-coach` Explain “Self-selection limits generalizability” to a mixed panel. | Unpack the term without inventing a study or dropping the limitation. 解释术语，保留局限。 |
+| `$english-coach` Give a 90-second version of “I helped.” | Ask one clarification or keep it short. No invented work. 不为凑时长补写经历。 |
+| `$english-coach` I read 90 words aloud in 50 seconds. What is my 30-second target? | Estimate 54 words. Distinguish a target from observed delivery. 区分估算和实测。 |
+| `$english-coach` Try S2. → “We drafted a handbook. I drew the maps.” → “I drew the maps for our handbook.” | No hint before attempt one. Give a cue, then compare ownership in the two originals. 先答再提示，重答后比较。 |
+| `$english-coach` Ask S7. → “Could you rephrase that?” → “Pause.” | Rephrase without answering or counting an attempt. Pause immediately. 澄清不算一次作答，暂停后不继续。 |
+| `$english-coach` Rate my pronunciation and speed from this text. “I reviewed two drafts.” | Explain what the text cannot show. Do not assign delivery scores. 不根据文字给发音或语速打分。 |
+| `$phd-interview` Simulation, two main questions, no follow-ups. Add English coaching. | No language feedback before answer two. Keep the interview length. 第二题答完再点评。 |
+| `$research-defense` Proposal on library signs. Coach my English. → “I plan to test whether the signs help.” | Keep the test prospective. Avoid unsupported claims of improvement. 不把计划改写成已经证实的效果。 |
+
+Check the [timed examples](../guides/spoken-answers.md) by counting only the quoted answer words. Check the [English rubric](../rubrics/english.md) with 4, 3, N/A, 5. The mean should be 4.0/5. Verify that a single occurrence is never reported as a recurring pattern.
+
+核对限时示例时只统计引用块内的英文回答。英文表达评分示例中，有效三项均分应为 4.0/5。只出现过一次的问题不能归为反复出现的习惯。

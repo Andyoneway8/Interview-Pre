@@ -36,6 +36,8 @@ Stop probing when the claim and its limit are clear or the follow-up limit is re
 
 ## Debrief
 
+When academic English coaching is requested, use the [English coach](../english-coach/SKILL.md) at the scheduled feedback time. Retain the research stage, the comparison being made and any limits on causal claims, even when shortening the answer.
+
 At the requested feedback time, identify the strongest defensible claim, the evidence or proposed check behind it and one unresolved limitation. Give one concrete next action. For a plan, phrase the revision in future or conditional language. For ongoing work, distinguish pilot observations from intended tests. Keep revisions faithful to the speaker's own contribution.
 
 Use the [session summary](../../../templates/session-summary.md) and, only on request, the [academic rubric](../../../rubrics/phd.md). For continuation, use `$research-defense` and include the stage, redacted claim, next probe and languages. Do not start another round until asked.

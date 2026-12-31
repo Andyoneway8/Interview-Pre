@@ -13,6 +13,9 @@ Use in chat. Keep the public template blank. Recap only what the speaker actuall
 | One priority and the phrase that revealed it · 一个改进点和对应的原话 | |
 | Change between attempts, if any · 重答前后的变化（如有） | |
 | Optional [general](../rubrics/general.md) or [academic](../rubrics/phd.md) ratings and evidence · 按需给出的通用或学术评分和依据 | |
+| Optional [English](../rubrics/english.md) feedback, one phrase to keep and one to practise · 可选英文点评、一个保留的表达和一个待练的表达 | |
+| Recurring pattern with two examples, if present · 如有重复问题，附两处依据 | |
+| Target time, word count and any self-timed result · 目标时长、词数与本人实测用时（如有） | |
 | A question to retry · 值得重答的一题 | |
 | What a better answer should make clear · 下一次要让听众听明白什么 | |
 
@@ -21,6 +24,10 @@ Use in chat. Keep the public template blank. Recap only what the speaker actuall
 Replace the brackets with a short, redacted summary. The new chat needs the context you paste. Include the previous answer only if you want a direct comparison.
 
 把括号替换为脱敏后的简短复盘。新对话需要你粘贴背景。想逐句对比时再附上上次的回答。
+
+> $english-coach Retry [question or drill ID] for [audience]. Target [seconds]. Check [one wording habit]. Give feedback in [language] after I answer.
+
+> $english-coach 请重练【原题或题号】，听众是【听众】，目标【秒数】秒。等我回答后，用【语言】点评【一个表达习惯】。
 
 For academic practice, keep the original skill name and include enough context to resume. Remove any details that could identify the project.
 

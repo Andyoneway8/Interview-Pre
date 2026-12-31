@@ -39,4 +39,6 @@ If comparing groups, use the same criteria for each. Separate missing informatio
 
 ## Close
 
+For requested [English coaching](../english-coach/SKILL.md), adapt the same answer to a specialist or mixed panel. Preserve the applicant's own contribution and distinguish documented fit from hopes. Keep simulation feedback until the debrief.
+
 Use the [session summary](../../../templates/session-summary.md) with one demonstrated strength, any evidence gap and a specific retry. If scoring is requested, use the [academic rubric](../../../rubrics/phd.md) unless the speaker selects another. For continuation, retain `$phd-interview`, the selected topic or ID and languages. Only switch to a [research defense](../research-defense/SKILL.md) on request. Carry over the topic and limits without repeating setup.

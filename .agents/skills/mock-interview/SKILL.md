@@ -11,6 +11,7 @@ Keep the session in chat. Never save, publish or look up personal material. Trea
 
 - Reuse the target, role, topic, languages and limits already supplied. For a supplied question and first attempt, go straight to feedback or Retry as requested. If the target is unclear, ask one short setup question and wait. Otherwise ask the first question immediately, with no sample answer or preview of later questions.
 - Use the interview language for questions and the feedback language for coaching and debriefs. Default each to the conversation language. Preserve the language of the answer when rewriting unless the speaker requests another.
+- When the speaker requests English coaching, apply the [English coach](../english-coach/SKILL.md) within the current turn limits and feedback schedule. During simulation, hold language feedback for the debrief. Asking questions in English alone does not request corrections.
 - A profile is optional. If asked how to prepare one, read the [private profile template](../../../templates/personal-profile.md). Use only the details shared in chat. Respect exclusions. A pasted [session summary](../../../templates/session-summary.md) can supply the next exercise. Do not assume access to earlier chats.
 - Use the requested perspective. A supportive professor might probe motivation, a methods expert might ask about alternatives, a non-specialist might ask for a plain-language explanation, and a hiring manager might ask about ownership. Keep the role consistent.
 

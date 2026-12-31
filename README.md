@@ -1,4 +1,4 @@
-# Interview-Pre · V1.2
+# Interview-Pre · V1.3
 
 Practise one interview question at a time. Try again with one specific change, or run a full rehearsal and review it at the end. For PhD, job and other formal interviews.
 
@@ -9,6 +9,27 @@ Practise one interview question at a time. Try again with one specific change, o
 Open this repository in Codex or select a Cloud environment with this checkout. Start a chat at the repository root and type `$` to find the skills. Pick one prompt below. No packages or API keys are required.
 
 用 Codex 打开仓库，或选择已检出本仓库的云环境。在仓库根目录新建对话，输入 `$` 查找技能。任选下面一条开始，无需安装依赖或配置 API 密钥。
+
+### [`$english-coach`](.agents/skills/english-coach/SKILL.md) · Interview English 英文口语与学术表达
+
+> $english-coach Give me three versions of this answer — minimal correction, natural spoken English and academic English for a mixed panel. “We discussed about the layout. I collected comments, but we didn't measure reading time.”
+
+> $english-coach 把这段中文笔记整理成自然的英文面试回答，用中文说明关键措辞。团队改了展板布局，我负责收集意见，但没有测量阅读时间。
+
+| Goal 目标 | Try it 练习方法 |
+| --- | --- |
+| [Natural and academic English 口语和学术表达](guides/english-expression.md) | Explain the same claim to a specialist and a non-specialist. 保留证据边界，分别向同行和跨专业评委解释同一观点。 |
+| [30, 60 and 90 seconds 三种目标时长](guides/spoken-answers.md) | Practise one answer at three lengths. Count words for planning, then time yourself aloud. 用词数备稿，实际朗读计时。 |
+| [Impromptu practice 即兴题库](question-bank/english.md) | Pick S1–S12 or ask for a surprise. Try once, get one cue and retry. 指定题号或随机抽题，先回答，再根据一条提示重答。 |
+| [English ratings 英文表达评分](rubrics/english.md) | Request a separate review of your original English. 按需评价本人英文原答，独立于学术或通用分数。 |
+
+> $english-coach Give me an unexpected question about a project decision. Let me try twice before showing a model answer.
+
+> $english-coach 练 S7。英文提问，中文反馈。第一遍只给一条改进提示，重答后再比较两版。最后总结我反复出现的表达问题，有两处原话支持才算重复。
+
+For a full interview, use the relevant skill below and ask for English feedback at the end. To edit a draft alone, paste it after your request. Keep personal material in chat.
+
+要练整场面试，请选择下方对应的技能并要求结束后再点评英语。只想改稿时，直接在指令后粘贴回答。个人材料只留在对话中。
 
 ### [`$phd-interview`](.agents/skills/phd-interview/SKILL.md) · PhD admissions 博士招生面试
 
@@ -21,6 +42,8 @@ Open this repository in Codex or select a Cloud environment with this checkout. 
 > $research-defense I plan to compare how readers use two versions of a transit map. Challenge the assumptions in my proposal, one question at a time.
 
 > $research-defense 我完成了一项访谈研究，发现部分乘客误解了图例。请从 E2 开始，围绕证据和结论边界用英文追问，中文反馈。
+
+> $research-defense I plan to compare two map legends. Simulate the defense in English. At the end, coach my academic English in Chinese, especially how I distinguish predictions from findings.
 
 **[PhD practice guide · 博士面试指南](guides/phd-interview.md)** — Choose a route or give a question ID. Each of 30 bilingual questions includes a condition for a follow-up. Use the [project card](templates/research-project.md) to prepare privately.
 

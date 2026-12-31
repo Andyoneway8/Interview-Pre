@@ -21,8 +21,10 @@
 /rubrics/*
 !/rubrics/general.md
 !/rubrics/phd.md
+!/rubrics/english.md
 !/question-bank/
 /question-bank/*
+!/question-bank/english.md
 !/question-bank/phd/
 /question-bank/phd/*
 !/question-bank/phd/motivation.md

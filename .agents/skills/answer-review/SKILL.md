@@ -11,6 +11,7 @@ Work in chat only. Never save, publish or look up personal material. Accept reda
 
 - If the answer is missing, ask for it and wait. If the question is unclear and would change the feedback, ask for the question first. Avoid asking for details already supplied.
 - Use the requested feedback language, defaulting to the conversation language. Keep the revision in the answer's language unless asked to translate.
+- For requested English phrasing, translation, timed versions or language ratings, apply the [English coach](../english-coach/SKILL.md) to this answer. Keep a single review and respect any request to retry unaided.
 - Use any audience or target supplied in chat. If the speaker asks what context to share, offer the relevant fields from the [profile template](../../../templates/personal-profile.md). A profile is optional. Never silently add claims from a profile to an answer.
 
 ## Diagnose
