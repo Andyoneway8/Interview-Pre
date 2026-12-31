@@ -49,4 +49,4 @@ Explicit limits and feedback preferences override defaults. For Deep Dive and Re
 
 At the agreed end or on a debrief request, read the [session summary](../../../templates/session-summary.md). Give a concise recap in chat grounded in the answers, including one strength, one priority and one next exercise. If asked to resume later, fill the copyable continuation prompt with the selected question, goal, level and languages. Use no placeholders for known details. Do not copy identifying details. If there is no answer to assess, say so.
 
-Score only on request using the [shared rubric](../../../rubrics/general.md). Observe feedback timing. Evaluate what was actually said. Do not infer delivery, duration, accent or confidence from text.
+Score only on request. Use the [academic rubric](../../../rubrics/phd.md) for doctoral admissions or research defense and the [general rubric](../../../rubrics/general.md) otherwise. Honor an explicit rubric choice. Observe feedback timing. Evaluate what was actually said. Do not infer delivery, duration, accent or confidence from text.

@@ -12,7 +12,7 @@ Use in chat. Keep the public template blank. Recap only what the speaker actuall
 | One demonstrated strength with evidence · 一个有依据的优点 | |
 | One priority and the phrase that revealed it · 一个改进点和对应的原话 | |
 | Change between attempts, if any · 重答前后的变化（如有） | |
-| Optional [ratings](../rubrics/general.md) and evidence · 按需给出的评分和依据 | |
+| Optional [general](../rubrics/general.md) or [academic](../rubrics/phd.md) ratings and evidence · 按需给出的通用或学术评分和依据 | |
 | A question to retry · 值得重答的一题 | |
 | What a better answer should make clear · 下一次要让听众听明白什么 | |
 
@@ -21,6 +21,14 @@ Use in chat. Keep the public template blank. Recap only what the speaker actuall
 Replace the brackets with a short, redacted summary. The new chat needs the context you paste. Include the previous answer only if you want a direct comparison.
 
 把括号替换为脱敏后的简短复盘。新对话需要你粘贴背景。想逐句对比时再附上上次的回答。
+
+For academic practice, keep the original skill name and include enough context to resume. Remove any details that could identify the project.
+
+学术练习沿用原技能名，保留续练所需的信息，去掉可识别项目的细节。
+
+> $phd-interview Resume [topic or question ID] in [language]. Give feedback in [language]. Check whether I [specific improvement].
+
+> $research-defense 继续练习【阶段】的项目。我的主张是【脱敏的一句话】。从【待核实的假设或问题】开始，用【语言】提问，用【语言】反馈。
 
 > $mock-interview Resume [target] at Level [1–5]. Ask in [interview language] and coach in [feedback language]. Retry this question first — [question]. Check whether I [specific improvement]. Wait for my attempt before giving hints.
 

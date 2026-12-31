@@ -15,7 +15,9 @@ Work in chat only. Never save, publish or look up personal material. Accept reda
 
 ## Diagnose
 
-Read the [shared rubric](../../../rubrics/general.md). Check relevance, ownership, evidence and clarity in that order. Focus on the single change that would help this listener most. Distinguish a team outcome from a personal decision and an observation from an explanation. Do not infer delivery, confidence, accent or duration from text.
+For doctoral or research defense answers, read the [academic rubric](../../../rubrics/phd.md). Separate completed work from plans, and distinguish documented group interests from assumptions about fit. For general answers, read the [general rubric](../../../rubrics/general.md) and check relevance, ownership, evidence and clarity in that order. Honor an explicit rubric choice.
+
+Focus on the single change that would help this listener most. Distinguish a team outcome from a personal decision and an observation from an explanation. Do not infer delivery, confidence, accent or duration from text.
 
 ## Respond
 

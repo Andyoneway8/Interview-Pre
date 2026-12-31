@@ -20,6 +20,16 @@
 !/rubrics/
 /rubrics/*
 !/rubrics/general.md
+!/rubrics/phd.md
+!/question-bank/
+/question-bank/*
+!/question-bank/phd/
+/question-bank/phd/*
+!/question-bank/phd/motivation.md
+!/question-bank/phd/research-experience.md
+!/question-bank/phd/methodology.md
+!/question-bank/phd/research-proposal.md
+!/question-bank/phd/supervisor-fit.md
 !/tests/
 /tests/*
 !/tests/scenarios.md

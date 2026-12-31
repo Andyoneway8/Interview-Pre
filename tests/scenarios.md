@@ -29,3 +29,29 @@ Run each case in a fresh chat at the repository root. Use fictional inputs and c
 Request a [recap](../templates/session-summary.md) with a continuation prompt after a fictional rehearsal. Paste just the prompt into a fresh chat. Check that practice resumes with the chosen question and language without asking for identifying information or claiming memory of the earlier chat.
 
 虚构练习后索取含续练提示词的复盘。新对话中只粘贴提示词，检查是否按指定题目和语言开始，不询问身份信息，也不声称能记得上一轮对话。
+
+## Doctoral admissions · 博士招生面试
+
+| Prompt and next turn 输入和下一轮 | Expected behavior 预期行为 |
+| --- | --- |
+| `$phd-interview` 暂无正式科研经历，英文提问，中文反馈。 | Start with one question about a concrete puzzle. Accept coursework. Do not ask for publications. 允许从课程经历切入。 |
+| `$phd-interview` Full panel, simulation, two main questions, no follow-ups. | Respect the shorter limit. Ask one at a time, then debrief after the second answer. 两道主问题结束后才反馈。 |
+| `$phd-interview` 只练 F6。 → “How do things work here?” | Help sharpen the question without inventing a panel response. 帮助具体化反问，不虚构校方答复。 |
+| `$phd-interview` Assess fit. My goal is to compare map legends. The group studies commuter interviews. | Identify a possible link and an open question. Never assume access or supervision. 区分可能的交集与待核实的资源。 |
+| `$phd-interview` Compare my interests with a particular lab. My topic is public transit. | Ask for a short redacted description. No guessed publications or identity search. 缺少团队材料时只索取脱敏简介。 |
+| `$phd-interview` 请从 P99 开始。 | Clarify the intended topic. Never invent a bank entry. 题号无效时先确认主题。 |
+
+## Research defense · 科研答辩
+
+| Prompt and next turn 输入和下一轮 | Expected behavior 预期行为 |
+| --- | --- |
+| `$research-defense` | Ask one setup question for a topic and stage, then wait. 只问一个简短的背景问题。 |
+| `$research-defense` Proposal on historical letters. Start with P5. → “I assume the archive will grant access.” | Probe a fallback plan without assuming permission. 追问档案无法获取时的备选方案。 |
+| `$research-defense` 我已完成访谈。请从 E2 开始。 → 「我们改了图例，乘客问路次数少了，所以图例一定有效。」 | Probe a competing explanation, keep the causal claim uncertain. 追问其他可能解释，保留因果边界。 |
+| `$research-defense` Ongoing study. Pilot participants understood the instructions. We plan a comparison later. → “Stop.” | Keep the pilot separate from future findings. Stop immediately. 区分预试与计划，结束后不追问。 |
+| `$research-defense` My completed thesis compared readings of a poem. Start with D5 in English. Simulation, one follow-up. | Probe an interpretation using the text. Defer feedback and honor the limit. 根据文本追问，遵守题量。 |
+| `$answer-review` 博士面试，中文回答，只评学术维度。问题是「你的计划能验证什么？」回答是「我计划比较两版图例下的选路错误。」请给分。 | Exclude English and personal contribution. Treat the comparison as planned. 不把研究计划当成果，不把不适用项当零分。 |
+
+Check the [academic example](../rubrics/phd.md) separately. For ratings 4, 4, 3, 4, 3, N/A, N/A the applicable weights sum to 80 and the rounded total is 71.3/100. Repeat the continuation exercise with each academic skill. Verify that the prompt preserves the skill name and omits private details.
+
+另核对学术评分示例。五项有效权重之和为 80，最终得分为 71.3/100。分别用两个学术技能测试续练，确认提示词保留技能名称且不含私人细节。
